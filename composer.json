@@ -1,0 +1,29 @@
+{
+    "name": "bytebeez/laravel-subscription-core",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Bytebeez\\LaravelSubscriptionCore\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anjan Talukdar"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10|^11|^12",
+        "illuminate/database": "^10|^11|^12",
+        "illuminate/filesystem": "^10|^11|^12"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bytebeez\\SubscriptionCore\\Providers\\SubscriptionServiceProvider"
+            ]
+        }
+    }
+}
