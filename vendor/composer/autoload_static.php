@@ -67,7 +67,7 @@ class ComposerStaticInit25c5d1d5db97c4b86de47aa89094f77e
         ),
         'B' => 
         array (
-            'Bytebeez\\LaravelSubscriptionCore\\' => 33,
+            'Bytebeez\\SubscriptionCore\\' => 26,
             'Brick\\Math\\' => 11,
         ),
     );
@@ -161,7 +161,7 @@ class ComposerStaticInit25c5d1d5db97c4b86de47aa89094f77e
         array (
             0 => __DIR__ . '/..' . '/nesbot/carbon/src/Carbon',
         ),
-        'Bytebeez\\LaravelSubscriptionCore\\' => 
+        'Bytebeez\\SubscriptionCore\\' => 
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),
